@@ -10,9 +10,10 @@ if (form) {
   if (params.get("sent")) document.getElementById("done").hidden = false;
 }
 
+if (list) list.innerHTML = localStorage.getItem("jobsHtml") || "<p>Loading jobs...</p>";
 fetch(API).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(data => {
   const jobs = data.map(j => ({ ...j, experience: j.experience ?? "" }));
-  if (list) list.innerHTML = jobs.map(card).join("") || "<p>No open jobs right now.</p>";
+  if (list) list.innerHTML = jobs.map(card).join("") || "<p>No open jobs right now.</p>"; if (list) localStorage.setItem("jobsHtml", list.innerHTML);
   if (detail) {
     const j = jobs.find(x => x.code === params.get("code"));
     detail.innerHTML = j
