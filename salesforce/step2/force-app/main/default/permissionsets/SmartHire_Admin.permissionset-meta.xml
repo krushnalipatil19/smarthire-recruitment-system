@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+<fieldPermissions><editable>true</editable><field>Candidate__c.Email__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Candidate__c.Phone__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Candidate__c.Qualification__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Candidate__c.Experience__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Candidate__c.Skills__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Candidate__c.Location__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Candidate__c.Resume_Link__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Job_Code__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Department__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Job_Description__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Required_Skills__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Experience_Required__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Location__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Salary_Range__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Opening__c.Status__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Application__c.Candidate__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Application__c.Job_Opening__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Application__c.Application_Date__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Application__c.Status__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Job_Application__c.HR_Remarks__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Candidate__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Job_Application__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Interview_Date__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Interview_Type__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Interviewer_Name__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Status__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Interview__c.Feedback__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Employee__c.Candidate__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Employee__c.Joining_Date__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Employee__c.Department__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Employee__c.Designation__c</field><readable>true</readable></fieldPermissions>
+<fieldPermissions><editable>true</editable><field>Employee__c.Employee_Status__c</field><readable>true</readable></fieldPermissions>
+<label>SmartHire Admin</label>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Candidate__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Job_Opening__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Job_Application__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Interview__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<objectPermissions><allowCreate>true</allowCreate><allowDelete>true</allowDelete><allowEdit>true</allowEdit><allowRead>true</allowRead><modifyAllRecords>true</modifyAllRecords><object>Employee__c</object><viewAllRecords>true</viewAllRecords></objectPermissions>
+<applicationVisibilities><application>SmartHire</application><visible>true</visible></applicationVisibilities><tabSettings><tab>Candidate__c</tab><visibility>Visible</visibility></tabSettings><tabSettings><tab>Job_Opening__c</tab><visibility>Visible</visibility></tabSettings><tabSettings><tab>Job_Application__c</tab><visibility>Visible</visibility></tabSettings><tabSettings><tab>Interview__c</tab><visibility>Visible</visibility></tabSettings><tabSettings><tab>Employee__c</tab><visibility>Visible</visibility></tabSettings>
+</PermissionSet>

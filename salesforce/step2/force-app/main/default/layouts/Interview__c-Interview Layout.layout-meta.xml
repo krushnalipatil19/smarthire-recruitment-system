@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Layout xmlns="http://soap.sforce.com/2006/04/metadata">
+<layoutSections><editHeading>true</editHeading><label>Information</label><layoutColumns><layoutItems><behavior>Readonly</behavior><field>Name</field></layoutItems><layoutItems><behavior>Edit</behavior><field>Candidate__c</field></layoutItems><layoutItems><behavior>Edit</behavior><field>Feedback__c</field></layoutItems><layoutItems><behavior>Edit</behavior><field>Interview_Date__c</field></layoutItems></layoutColumns><layoutColumns><layoutItems><behavior>Edit</behavior><field>Interview_Type__c</field></layoutItems><layoutItems><behavior>Edit</behavior><field>Interviewer_Name__c</field></layoutItems><layoutItems><behavior>Edit</behavior><field>Job_Application__c</field></layoutItems><layoutItems><behavior>Edit</behavior><field>Status__c</field></layoutItems></layoutColumns><style>TwoColumnsTopToBottom</style></layoutSections>
+</Layout>

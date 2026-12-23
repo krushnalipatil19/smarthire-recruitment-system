@@ -1,0 +1,18 @@
+:root{--ink:#14213d;--bg:#f5f8fc;--blue:#1f4fd8;--sun:#ffc43d;--line:#d5deec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Trebuchet MS",Verdana,sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;padding:16px 6vw;background:var(--ink)}
+header a{color:#fff;text-decoration:none;margin-right:18px}
+.logo{font-weight:bold;font-size:1.3rem}
+nav a[aria-current]{border-bottom:3px solid var(--sun)}
+main{max-width:720px;margin:auto;padding:32px 20px;min-height:75vh}
+h1{font-size:2.2rem;line-height:1.15}
+.hero{border-left:8px solid var(--sun);padding-left:20px;margin-bottom:40px}
+a{color:var(--blue)}
+article{border-top:1px solid var(--line);padding:4px 0}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:6px;padding:12px 22px;font:inherit;text-decoration:none;cursor:pointer}
+label{display:block;margin-bottom:14px}
+input,select,textarea{display:block;width:100%;padding:10px;font:inherit;border:1px solid var(--line);border-radius:6px}
+.note{background:#e3f6e8;padding:12px}
+footer{text-align:center;padding:20px}
+:focus-visible{outline:3px solid var(--sun)}
