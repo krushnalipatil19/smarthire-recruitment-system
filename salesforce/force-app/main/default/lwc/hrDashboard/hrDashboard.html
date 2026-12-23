@@ -1,0 +1,16 @@
+<template>
+    <lightning-card title="HR Dashboard" icon-name="standard:dashboard">
+        <lightning-button slot="actions" label="Refresh" onclick={handleRefresh}></lightning-button>
+        <p lwc:if={error} class="slds-p-around_medium">{error}</p>
+        <div class="slds-grid slds-wrap slds-p-around_small">
+            <template for:each={tiles} for:item="tile">
+                <div key={tile.key} class="slds-col slds-size_1-of-2 slds-medium-size_1-of-5 slds-p-around_x-small">
+                    <div class="slds-box slds-text-align_center">
+                        <p class="slds-text-heading_large">{tile.value}</p>
+                        <p>{tile.label}</p>
+                    </div>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
