@@ -1,0 +1,19 @@
+<template>
+    <lightning-card title="Application Pipeline" icon-name="standard:opportunity">
+        <div class="board">
+            <template for:each={columns} for:item="col">
+                <div key={col.status} class="column" data-status={col.status} ondragover={dragOver} ondrop={drop}>
+                    <h2 class="slds-text-title_bold slds-m-bottom_small">{col.title}</h2>
+                    <template for:each={col.cards} for:item="a">
+                        <div key={a.Id} class="slds-box slds-box_x-small slds-m-bottom_small item" draggable="true" data-id={a.Id} ondragstart={dragStart}>
+                            <p class="slds-text-title_bold">{a.Candidate__r.Name}</p>
+                            <p>{a.Job_Opening__r.Name}</p>
+                            <p class="slds-text-color_weak">{a.Name}</p>
+                            <lightning-combobox label="Status" variant="label-hidden" options={options} value={a.Status__c} data-id={a.Id} onchange={change}></lightning-combobox>
+                        </div>
+                    </template>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>
